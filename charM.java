@@ -4,5 +4,6 @@ public class charM {
         String a = "ritik gurjar";
 
         System.out.println(a.charAt(a.length()-1));
+        // it will print the last character of the string
     }
 }
